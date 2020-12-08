@@ -49,7 +49,7 @@ about                                      Displays information about the curren
 help                                       Displays help for a command
 list                                       Lists commands
 assets
-	assets:install                             Installs bundles web assets under a public directory
+    assets:install                             Installs bundles web assets under a public directory
 cache
     cache:clear                                Clears the cache
     cache:pool:clear                           Clears cache pools
