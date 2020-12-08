@@ -10,12 +10,11 @@ symfony check:requirements
 ### Création d'une application [Symfony](https://symfony.com/)
 
 1. Avec [Symfony Cli](https://symfony.com/download) 
-```
-- Application Web Traditionnel
+- Application **Web Traditionnel**
 ```
 symfony new my_project_name --version=next --full
 ```
-Symfony MicroService
+- Application Symfony **MicroService**
 ```
 symfony new my_project_name --version=next
 ```
