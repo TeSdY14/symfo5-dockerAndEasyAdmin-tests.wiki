@@ -10,11 +10,11 @@ symfony check:requirements
 ### Création d'une application [Symfony](https://symfony.com/)
 
 1. Avec [Symfony Cli](https://symfony.com/download) 
-- Application **Web Traditionnel**
+* Application **Web Traditionnel**
 ```
 symfony new my_project_name --version=next --full
 ```
-- Application Symfony **MicroService**
+* Application Symfony **MicroService**
 ```
 symfony new my_project_name --version=next
 ```
@@ -24,23 +24,27 @@ symfony new my_project_name --version=next
 ```
 composer create-project symfony/website-skeleton:"5.2.x@dev" my_project_name
 ```
-Symfony MicroService
+- Symfony MicroService
 ```
 composer create-project symfony/skeleton:"5.2.x@dev" my_project_name
 ``` 
 
-
-Démarrer le server symfony 
+* Démarrer le server symfony 
 ```
 symfony server:start
 ```
 
-Liste des routes disponibles 
+* Sécurité 
+```
+symfony check:security
+``` 
+
+* Liste des routes disponibles 
 ```
 symfony console debug:router
 ```
 
-### LISTE DES COMMANDES SYMFONY 
+### LISTE DE COMMANDES SYMFONY 
 ```yaml
 php bin/console list
 > 
