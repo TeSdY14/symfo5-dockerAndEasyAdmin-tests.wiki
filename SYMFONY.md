@@ -4,8 +4,11 @@
 symfony check:requirements
 
 ## INSTALLER [SYMFONY](https://symfony.com/)
+
 [SYMFONY CLI](https://symfony.com/download) 
+
 ### Création d'une application [Symfony](https://symfony.com/)
+
 1. Avec [Symfony Cli](https://symfony.com/download) 
 ```
 - Application Web Traditionnel
