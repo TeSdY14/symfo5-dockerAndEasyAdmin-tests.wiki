@@ -51,8 +51,8 @@ list                                       Lists commands
 assets
 	assets:install                             Installs bundles web assets under a public directory
 cache
-	cache:clear                                Clears the cache
-	cache:pool:clear                           Clears cache pools
+    cache:clear                                Clears the cache
+    cache:pool:clear                           Clears cache pools
 	cache:pool:delete                          Deletes an item from a cache pool
 	cache:pool:list                            List available cache pools
 	cache:pool:prune                           Prunes cache pools
