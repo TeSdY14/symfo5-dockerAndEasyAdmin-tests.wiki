@@ -28,6 +28,7 @@ composer create-project symfony/website-skeleton:"5.2.x@dev" my_project_name
 ```
 composer create-project symfony/skeleton:"5.2.x@dev" my_project_name
 ``` 
+### ET ENSUITE 
 
 * Démarrer le server symfony 
 ```
