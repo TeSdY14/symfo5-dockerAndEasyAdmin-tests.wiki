@@ -26,7 +26,7 @@ docker-compose ps -a
 ```
 symfony open:local:rabbitmq
 ``` 
-- ### lancer des "workers" en tache de fond (permet par exemple de consommer les messages en queue automatiquement. Option '--watch' dit à Symfony que la commande doit être redémarrée chaque fois qu'il y a un changement dans un des fichiers des répertoires listés : `/config/`, `/src/`, `/templates/`, `/vendor/`).
+- ### lancer des "workers" en tache de fon, cela permet par exemple de consommer les messages en queue automatiquement (L'option '--watch' signale à Symfony que la commande doit être redémarrée chaque fois qu'il y a un changement dans un des fichiers des répertoires listés : `/config/`, `/src/`, `/templates/`, `/vendor/`).
 ```
 symfony run -d --watch=config,src,templates,vendor symfony console messenger:consume async
 ``` 
