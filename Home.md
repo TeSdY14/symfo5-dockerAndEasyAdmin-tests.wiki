@@ -1,6 +1,6 @@
 # ACCUEIL 
 
-## Commande régulière : 
+## Commandes régulières : 
 
 - ### Démarrer serveur Symfony (option '-d' => en tache de fond)
 ```
