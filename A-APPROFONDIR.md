@@ -1,7 +1,6 @@
 Eviter des requêtes SQL avec les [ESIs (Edge Side Includes)](https://symfony.com/doc/current/http_cache/esi.html)
 -> Un ESI est un moyen d’intégrer le résultat d’une requête HTTP dans une autre.
 
-```
 Le listener **TwigEventSubscriber** injecte une variable globale dans Twig 
 
 avec `tous les objets de conférence`, _et ce sur chaque page du site web_.
@@ -24,4 +23,3 @@ il suffit de le déplacer en dehors de la requête HTTP en cours en créant une 
 _ESI correspond parfaitement à ce cas d’utilisation. 
 
 Un ESI est un moyen d’intégrer le résultat d’une requête HTTP dans une autre_.
-```
