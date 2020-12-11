@@ -2,7 +2,10 @@ Obtenir l'entête d'une page :
 ```
 curl -X HEAD -I https://127.0.0.1:8000 --ssl-no-revoke 
 ```
-
+OU
+```
+curl -X GET -I https://127.0.0.1:8000 --ssl-no-revoke
+```
 Option : "**_--ssl-no-revoke_**" est ajouté afin de solutionner le problème de certificat 
 
 Si cette option n'est pas ajouté 
