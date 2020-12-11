@@ -13,3 +13,4 @@ symfony run -d --watch=config,src,templates,vendor symfony console messenger:con
 * '`/templates/`' ; 
 * '`/vendor/`' 
 
+NotaBene : Ne pas utiliser **-vv** afin d'éviter les doublons dans `server:log` (messages enregistrés et messages de la console).
