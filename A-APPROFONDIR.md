@@ -9,7 +9,7 @@ De nouvelles conférences ne seront pas ajoutées tous les jours => **et là, le
 
 **_Il faudrait mettre en cache les _noms_ et les _slugs_ des conférences avec le cache Symfony_**, mais dès que possible, 
 
-**SE REPOSER SUR LE ­SYSTEME DE MISE EN CACHE HTTP !!** 
+**SE PEUT REPOSER SUR LE ­SYSTEME DE MISE EN CACHE HTTP !!** 
 
 Lorsque l'on veut mettre en cache un fragment d’une page, il suffit de le déplacer en dehors de la requête HTTP en cours en créant une sous-requête.
 
