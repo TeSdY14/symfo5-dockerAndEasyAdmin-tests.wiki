@@ -1,6 +1,6 @@
 Quelques règles Symfony 
 
-## Décider quelle abstraction utiliser
+## Décider quelle abstraction utiliser pour les "constantes"
 - Si la valeur est sensible (mots de passe, jetons API, etc.), utiliser le [stockage de chaîne secrète de Symfony](https://symfony.com/doc/current/configuration/secrets.html) ou un Vault ;
 
 Listing
