@@ -22,7 +22,7 @@ symfony console debug:container --env-vars
 
 ### Si la valeur peut être différente d’un environnement à l’autre
 #### Utiliser un [paramètre de conteneur](https://symfony.com/doc/current/service_container.html#service-parameters)
-- Listing des paramètre de conteneur
+- Listing des paramètres de conteneur
 ``` 
 symfony console debug:container --parameters [--env=dev|test|prod]
 ```
