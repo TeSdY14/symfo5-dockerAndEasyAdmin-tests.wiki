@@ -1,5 +1,12 @@
 # Quelques règles Symfony 
 
+**Les messages flash utilisent le `système de session HTTP` comme support de stockage**. 
+La principale conséquence est que **le cache HTTP est désactivé**, _car le système de session doit être démarré pour vérifier les messages_. 
+
+C’est la raison pour laquelle **il est préférable d'ajouter le code pour les messages flash dans le template où il sera affiché** et non dans le template de base, _cela fait perdre le cache HTTP pour la page d’accueil_.
+
+
+
 ## Décider quelle abstraction utiliser pour les "constantes"
 
 ### Si la valeur est sensible (mots de passe, jetons API, etc.)
