@@ -67,6 +67,16 @@ module.exports = Encore.getWebpackConfig();
 ```
 
 ## Exécuter la SPA dans le navigateur 
+
+### PENSER A EXPOSER LA VARIABLE D'ENVIRONNEMENT 
+```
+API_ENDPOINT=`symfony var:export SYMFONY_PROJECT_DEFAULT_ROUTE_URL --dir=..` yarn encore dev
+```
+#### Et en tache de fond 
+```
+API_ENDPOINT=`symfony var:export SYMFONY_DEFAULT_ROUTE_URL --dir=..` symfony run -d --watch=webpack.config.js yarn encore dev --watch
+```
+
 ```
 symfony server:start -d --passthru=index.html
 ``` 
