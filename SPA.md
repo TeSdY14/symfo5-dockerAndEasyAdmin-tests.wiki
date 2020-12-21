@@ -1,8 +1,8 @@
-# SINGLE PAGE APPLICATION
+# SINGLE PAGE APPLICATION - `PREACT`
 
 ## Création
 (depuis la racine du projet) 
-### Création des répertoires pour la SPA
+### Création des [répertoires de la SPA](https://github.com/TeSdY14/symfo5-dockerAndEasyAdmin-tests/tree/main/spa)
 ```
 mkdir -p spa/src spa/public spa/assets/css
 ```
@@ -10,23 +10,61 @@ mkdir -p spa/src spa/public spa/assets/css
 ```
 cp assets/css/*.scss spa/assets/css/
 ```
-### Se positionner à la racine du projet SPA 
+### Se positionner à [la racine du projet SPA](https://github.com/TeSdY14/symfo5-dockerAndEasyAdmin-tests/tree/main/spa)
 ```
 cd spa
 ```
 
-## Initialiser le `package.json`
+## Initialiser le [`package.json`](https://github.com/TeSdY14/symfo5-dockerAndEasyAdmin-tests/blob/main/spa/package.json)
 ```
 yarn init - y
 ```
 
-## Dépendances 
+## Quelques dépendances 
+### Pour les styles
 ```
 yarn add @symfony/webpack-encore @babel/core @babel/preset-env babel-presetpreact preact html-webpack-plugin bootstrap
 ```
+### Router
+```
+yarn add preact-router
+```
+### Loader Sass 
+``` 
+yarn add node-sass "sass-loader@^9.0"
+```
+Penser à l'activer dans [`webpack.config.js`](https://github.com/TeSdY14/symfo5-dockerAndEasyAdmin-tests/blob/main/spa/webpack.config.js) 
+```
+Encore
+    …
+    .enableSassLoader() 
+    …
+;
+```
 
-### Penser à créer un `.gitignore` (`/node_modules`, `/public/`, `yarn-error.log`, `/app`)
-### et faire la configuration de webpack.config.js 
+### Créer un [`.gitignore`](https://github.com/TeSdY14/symfo5-dockerAndEasyAdmin-tests/blob/main/spa/.gitignore) 
+```
+/node_modules, 
+/public/, 
+yarn-error.log, 
+/app
+```
+### Ainsi que [webpack.config.js](https://github.com/TeSdY14/symfo5-dockerAndEasyAdmin-tests/blob/main/spa/webpack.config.js) 
+```js    
+const Encore = require('@symfony/webpack-encore');
+const HtmlWebpackPlugin = require('html-webpack-plugin');
+
+Encore
+    .setOutputPath('public/')
+    .setPublicPath('/')
+    .cleanupOutputBeforeBuild()
+    .addEntry('app', './src/app.js')
+    .enablePreactPreset()
+    .enableSingleRuntimeChunk()
+    .addPlugin(new HtmlWebpackPlugin({ template: 'src/index.ejs', alwaysWriteToDisk: true }))
+;
+module.exports = Encore.getWebpackConfig();
+```
 
 ## Exécuter la SPA dans le navigateur 
 ```
@@ -35,8 +73,8 @@ symfony server:start -d --passthru=index.html
 
 **--passthru=** = indique au serveur web de transmettre toutes les requêtes HTTP au fichier `public/index.html` (`public/` est le répertoire par défaut du serveur web) 
 
-## Pour COMPILER LES ASSETS (fichiers .css et .js) 
-A chaque changement du code `coté Front` (react), lancer la commande 
+## COMPILER LES ASSETS (fichiers .css et .js) 
+**A chaque modification du code** 
 ```
 yarn encore dev
 ```
