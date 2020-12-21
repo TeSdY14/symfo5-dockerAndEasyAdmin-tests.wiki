@@ -73,6 +73,15 @@ symfony server:start -d --passthru=index.html
 
 **--passthru=** = indique au serveur web de transmettre toutes les requêtes HTTP au fichier `public/index.html` (`public/` est le répertoire par défaut du serveur web) 
 
+### PENSER A EXPOSER LA VARIABLE D'ENVIRONNEMENT 
+```
+API_ENDPOINT=`symfony var:export SYMFONY_PROJECT_DEFAULT_ROUTE_URL --dir=..` yarn encore dev
+```
+#### Et en tache de fond 
+```
+API_ENDPOINT=`symfony var:export SYMFONY_DEFAULT_ROUTE_URL --dir=..` symfony run -d --watch=webpack.config.js yarn encore dev --watch
+```
+
 ## COMPILER LES ASSETS (fichiers .css et .js) 
 **A chaque modification du code** 
 ```
