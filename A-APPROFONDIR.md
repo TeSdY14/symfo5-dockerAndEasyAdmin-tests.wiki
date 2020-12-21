@@ -13,6 +13,6 @@ De nouvelles conférences ne seront pas ajoutées tous les jours => **et là, le
 
 Lorsque l'on veut mettre en cache un fragment d’une page, il suffit de le déplacer en dehors de la requête HTTP en cours en créant une sous-requête.
 
-_ESI correspond parfaitement à ce cas d’utilisation. 
+_ESI correspond parfaitement à ce cas d’utilisation._ 
 
 **Un ESI est un moyen d’intégrer le résultat d’une requête HTTP dans une autre**.
